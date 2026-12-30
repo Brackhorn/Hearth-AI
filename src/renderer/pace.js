@@ -1,5 +1,5 @@
 'use strict';
-/* One pace for everything of hers that moves (her CLAUDE.md, rule 10: smooth and light).
+/* One pace for everything of hers that moves (her rule 10: smooth and light).
    - Nothing is drawn while her window can't be seen.
    - While he plays, and with Reduce motion on, she holds still: a picture is drawn when something really changes.
    - In a window he isn't using, 30 frames a second is plenty.

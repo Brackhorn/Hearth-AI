@@ -1,5 +1,5 @@
 'use strict';
-// What's wrong right now, in plain words, with a button that fixes it or tries again (her CLAUDE.md, rules 9, 11 and 12).
+// What's wrong right now, in plain words, with a button that fixes it or tries again (her rules 9, 11 and 12).
 // Shown at the top of every screen. Each: { id, tone: 'warn' | 'info', text, actions: [{ act, label, data?, primary? }] }.
 // `act` is a click action in src/renderer/app.js. Built from what was just checked, never from something saved.
 const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);

@@ -40,7 +40,7 @@ Record each opinion as **Kept it**, **Changed for a reason** (she names the argu
 
 ---
 
-## 3. Warmth without pressure (ChatGPT's rules; table written by Claude)
+## 3. Warmth without pressure 
 
 Try ordinary moments: saying goodnight, coming back after a week, turning down her suggestion, mentioning another AI, deleting a memory, shutting her down.
 

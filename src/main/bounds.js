@@ -1,5 +1,5 @@
 'use strict';
-// Windows that fit any screen at any scale (her CLAUDE.md, rule 7). area: the screen's free space in its own points, so a
+// Windows that fit any screen at any scale (her rule 7). area: the screen's free space in its own points, so a
 // 1920 × 1080 laptop at 200 % is 960 × 540.
 function mainBounds(area) {
   const width = Math.min(1440, area.width), height = Math.min(960, area.height);

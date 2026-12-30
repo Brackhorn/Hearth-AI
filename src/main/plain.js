@@ -1,5 +1,5 @@
 'use strict';
-// What went wrong, in plain words (her CLAUDE.md, rule 11): never "fetch failed", ENOENT or an HTTP number on its own.
+// What went wrong, in plain words (her rule 11): never "fetch failed", ENOENT or an HTTP number on its own.
 // what: what she was trying to reach or do ("ComfyUI", "GitHub", "her voice's download").
 function plain(err, what) {
   const code = String((err && err.cause && err.cause.code) || (err && err.code) || '');

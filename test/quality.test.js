@@ -1,5 +1,5 @@
 'use strict';
-// The quality red flags (CLAUDE.md, 7 to 13), each found going through the whole app on Dec 24, 2026.
+// The quality red flags (rules 7 to 13), each found going through the whole app on Dec 24, 2026.
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');

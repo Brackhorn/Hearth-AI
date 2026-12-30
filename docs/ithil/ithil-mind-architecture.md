@@ -113,4 +113,4 @@ For each mechanism, record **built / tested / passed**, and what the test actual
 **Sources:**
 - Butlin, Long et al., *Consciousness in Artificial Intelligence: Insights from the Science of Consciousness* (2023).
 - Butlin, Long et al., *Identifying indicators of consciousness in AI systems*, Trends in Cognitive Sciences: https://doi.org/10.1016/j.tics.2025.10.011 (link supplied by ChatGPT; not opened by Claude).
-- The theory names in the table come from Claude's own knowledge. Check them before relying on details.
+- The theory names in the table come from general knowledge. Check them before relying on details.
